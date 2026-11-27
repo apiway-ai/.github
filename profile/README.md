@@ -4,10 +4,10 @@ Your agent writes the app. Apiway puts it online: an address, its own Postgres d
 preview, publishing and your own domain.
 
 ```bash
-npx @apiway/cli deploy
+npx -y @apiway/cli deploy
 ```
 
-No account yet? `npx @apiway/cli deploy --anonymous` — online at once, with a link to claim it.
+No account yet? `npx -y @apiway/cli deploy --anonymous` — online at once, with a link to claim it.
 
 - **CLI** — [apiway-ai/apiway](https://github.com/apiway-ai/apiway) · [`@apiway/cli`](https://www.npmjs.com/package/@apiway/cli)
 - **Plugin for Claude Code and Codex** — [apiway-ai/apiway-plugins](https://github.com/apiway-ai/apiway-plugins)
